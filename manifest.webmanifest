@@ -1,0 +1,16 @@
+{
+  "name": "Daily Life Tracker",
+  "short_name": "LifeTracker",
+  "description": "A calm daily tracker for study, gym, nutrition, work, habits, sleep, and weekly review.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7faf7",
+  "theme_color": "#dceee7",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23dceee7'/%3E%3Cpath d='M51 118c27-5 48-28 55-69 24 19 38 43 35 72-3 27-25 45-55 43-21-2-39-13-45-29 21-2 47-14 66-41-23 19-49 28-56 24Z' fill='%233d6656'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
